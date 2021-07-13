@@ -13,3 +13,6 @@ The steps will be explained by taking “SMS Channel” component as an example.
 
      ![](https://github.com/SafaQADoc/Documentation/blob/main/doc2.PNG)
 
+
+  | col1 | col2  | col3 |
+   --- | ---  | --- 
