@@ -11,3 +11,5 @@ The steps will be explained by taking “SMS Channel” component as an example.
 
 * 	 Logout using a command **docker logout**.
 
+     ![](https://github.com/SafaQADoc/Documentation/blob/main/doc2.PNG)
+
