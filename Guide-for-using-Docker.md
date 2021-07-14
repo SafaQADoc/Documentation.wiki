@@ -22,6 +22,7 @@ The steps will be explained by taking “SMS Channel” component as an example.
 
   | col1 | col2  | col3 |
 
+   --- | ---  | --- 
+
 # Authentication22:
 
-   --- | ---  | --- 
