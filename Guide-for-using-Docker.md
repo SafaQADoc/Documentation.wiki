@@ -1,5 +1,6 @@
-# Table of contents
+# Table of contents 
 1.  [Authentication](Authentication)
+2.  [Authentication22](Authentication22)
 
 The steps will be explained by taking “SMS Channel” component as an example.
 
@@ -20,4 +21,7 @@ The steps will be explained by taking “SMS Channel” component as an example.
   [docker](https://www.docker.com/)
 
   | col1 | col2  | col3 |
+
+# Authentication22:
+
    --- | ---  | --- 
