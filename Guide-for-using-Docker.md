@@ -21,8 +21,8 @@ The steps will be explained by taking “SMS Channel” component as an example.
   [docker](https://www.docker.com/)
 
   | col1 | col2  | col3 |
-
    --- | ---  | --- 
+
 
 # Authentication22:
 
